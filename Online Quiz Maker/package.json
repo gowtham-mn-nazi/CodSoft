@@ -1,0 +1,10 @@
+{
+  "name": "codsoft_task_2",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm run dev --prefix server",
+    "start": "npm run start --prefix server",
+    "init:db": "npm run init:db --prefix server"
+  }
+}
